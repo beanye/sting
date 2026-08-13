@@ -1,2 +1,1 @@
-link to stingtype (scripting language embedded in sting.):
-https://github.com/ifee11ikeiediagcmdrn/sting-type
+I'm on hiatus, and want to work on my programming language "StingType" or other projects for now.  
