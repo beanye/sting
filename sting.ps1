@@ -314,49 +314,6 @@ function Show-CmdHelp {
     else { Write-Color "  hlp: unknown command '$name'" -Fg 'Red' }
 }
 
-# ============================================================
-#  STING SCRIPT INTERPRETER  (.st)
-#  Lua x assembly flavour
-#
-#  local x = 10          declare variable
-#  x = x + 1             assign / math (any PS operator)
-#  print("text")         print  (also print(var))
-#  print(x)              print variable
-#  sb "text"             alias for print
-#  input(var,"prompt")   read user input
-#  if x > 10 then        conditional (==  ~=  !=  <  >  <=  >=)
-#  elseif ... then
-#  else
-#  end
-#  for i=1,10 do         numeric for (optional ,step)
-#  end
-#  while x<10 do
-#  end
-#  repeat
-#  until x >= 10
-#  fn name()             function def
-#  endfn
-#  call name()           call function
-#  push stk, val         stack push
-#  pop  stk, var         stack pop -> var
-#  peek stk, var         peek top  -> var
-#  table.new  t
-#  table.set  t,key,val
-#  table.get  t,key,var
-#  table.del  t,key
-#  table.keys t,var
-#  str.upper x,out  str.lower x,out  str.len x,out
-#  str.cat a,b,out  str.find x,"sub",out
-#  str.slice x,s,e,out   (0-based inclusive)
-#  str.split x,"sep",out
-#  math.floor x,out  math.ceil x,out  math.abs x,out
-#  math.sqrt x,out   math.rand lo,hi,out  math.pow x,y,out
-#  goto LABEL  ::LABEL::
-#  lst  cd  new  md  del  exc  sb  wgt  pcm  rbt  cpwr
-#  pause  wait(N)  stop
-#  -- comment  // comment  ; comment
-# ============================================================
-
 $script:ST_Vars   = @{}
 $script:ST_Funcs  = @{}   # name -> line index of fn header
 $script:ST_Stack  = @{}   # named stacks
